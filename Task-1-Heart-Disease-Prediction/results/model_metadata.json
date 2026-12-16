@@ -1,0 +1,25 @@
+{
+    "project": "Heart Disease Prediction",
+    "internship": "Growfinix Technology",
+    "dataset": "UCI Cleveland Heart Disease",
+    "model": "Logistic Regression",
+    "best_parameters": {
+        "classifier__C": 0.1,
+        "classifier__class_weight": "balanced"
+    },
+    "cross_validation_roc_auc": 0.9027904462687071,
+    "test_metrics": {
+        "Accuracy": 0.8852459016393442,
+        "Precision": 0.8387096774193549,
+        "Recall": 0.9285714285714286,
+        "F1-Score": 0.8813559322033898,
+        "Specificity": 0.8484848484848485,
+        "Balanced Accuracy": 0.8885281385281385,
+        "ROC-AUC": 0.9653679653679654,
+        "Average Precision": 0.9622457205650482
+    },
+    "input_features": 13,
+    "processed_features": 28,
+    "training_records": 242,
+    "testing_records": 61
+}
