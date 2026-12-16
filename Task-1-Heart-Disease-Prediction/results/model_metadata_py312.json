@@ -1,0 +1,20 @@
+{
+    "project": "Heart Disease Prediction",
+    "dataset": "UCI Heart Disease",
+    "model": "Logistic Regression",
+    "python": "3.12.10",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.6.1",
+    "scipy": "1.16.3",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "best_parameters": {
+        "classifier__C": 0.1,
+        "classifier__class_weight": "balanced"
+    },
+    "cross_validation_roc_auc": 0.9027904462687071,
+    "training_records": 242,
+    "testing_records": 61,
+    "processed_features": 28
+}
